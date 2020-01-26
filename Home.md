@@ -42,6 +42,7 @@ El control del medidor se realiza mediante un encoder rotatorio con interruptor.
 
 # **Comprobación de dispositivos**
 El zócalo ZIF está dividido en tres puntos de prueba que denominaremos TP1, TP2 y TP3. La distribución de estos tres puntos de prueba es la siguiente:
+
 ![ZIF](https://github.com/fgcoca/Medidor-componentes-GM328A/blob/master/images/zocalo-TP.png)
 
 El dispositivo a comprobar se fija o en los puntos de prueba SMT o en el zócalo ZIF (del inglés, Zero Insertion Force) accionando la palanca de la que va provisto. La palanca levantada 90º abre los orificios de prueba para introducir los pines del componente y cuando la pasamos a posición horizontal este queda fijado y listo para las pruebas. 
@@ -69,14 +70,14 @@ Conectamos los tres puntos de prueba TP1, TP2 y TP3 con un cable. Ahora presiona
 
 Durante el proceso de calibración rápida aparecerán algunos datos en la pantalla, no tenemos que hacer nada con ellos, tan solo esperar hasta que la cadena "Probes isolate!" parpadeando aparezca en la pantalla. Retiramos las conexiones de TP1, TP2 y TP3 y de nuevo esperamos hasta que aparezca en la pantalla la cadena "End Test" indicadora de que la calibración rápida habrá finalizado. 
 
-![Enlace al video de Youtube](https://youtu.be/ZHTkDylreZA)
+[Enlace al video de Youtube](https://youtu.be/ZHTkDylreZA)
 
 ## **Calibración completa**
 Esta función de calibración está disponible en el menú y debemos tener a mano un condensador de  entre 100nF y 20μF y dos cables para cortocircuitar los tres puntos de prueba TP1, TP2 y TP3.  En mi caso usaré una ñapa de tres condensadores en paralelo para conseguir 220nF.
 
 Sin tener nada conectado en los puntos de medida alimentamos el medidor y cuando nos muestre en pantalla una interrogación realizamos una pulsación larga hasta que nos aparezca el menú de opciones. Entramos en el menú y giramos el encoder hasta que localicemos la entrada "Selftest", luego presionamos el botón para acceder al proceso de calibración completa, aparecerá en la pantalla la cadena "short Probes!". Conectamos TP1 con TP2 y TP3 con sendos cables y esperamos a que el proceso de calibración realice sus tareas. Cuando en la pantalla parpadea la cadena “isolate Probes!” retiramos los cables y esperamos hasta que aparezca el mensaje "1- || -3> 100nF" para insertar el condensador citado entre los puntos de prueba TP1 y TP3. Dejamos que el proceso siga hasta que aparezca en la pantalla la cadena "End Test", y la calibración habrá finalizado con éxito. 
 
-![Enlace al video en Youtube](https://youtu.be/oIjFkCV1o74)
+[Enlace al video en Youtube](https://youtu.be/oIjFkCV1o74)
 
 # **Indicaciones de utilización**
 Normalmente el medidor muestra el voltaje de la batería con cada arranque mostrando durante un segundo "VCC = x.xxV". Si este cae por debajo de un límite, se muestra una advertencia y debemos reemplazarla o recargarla lo antes posible.  
@@ -91,10 +92,11 @@ El dispositivo es poco preciso cuando medimos inductancia y resistencia equivale
 
 # **Menú de opciones y medición de componentes**
 Una vez dentro de alguna de las opciones una pulsación larga permite salir de esta opción. El menú dispone de las siguientes entradas:
-• Switch off
-Esta opción nos permite apagar el dispositivo.
-• Transistores
-Comprobación de transistores. Es también la opción por defecto cuando se enciende el medidor. 
+
+• Switch off. Esta opción nos permite apagar el dispositivo.
+
+• Transistores. Comprobación de transistores. Es también la opción por defecto cuando se enciende el medidor. 
+
 **Transistores PNP y NPN**. Conectamos cada patilla en un TP del zócalo y tras la comprobación se muestra el símbolo de un transistor con los nombres de las patillas y un número asociado, el tipo y si es NPN o PNP, la ganancia en corriente hFE, la tensión base-emisor,  las corrientes y la relación entre el nombre de las patillas y el TP asociado, es decir que patilla es cada cual. 
 
 En la imagen siguiente se muestran los datos correspondientes a la prueba del transistor 2N2222A:
@@ -103,4 +105,4 @@ En la imagen siguiente se muestran los datos correspondientes a la prueba del tr
 
 Cuando medimos transistores JFET y MOSFET no es posible definir el drenador debido a que la corriente por la puerta del transistor rs del mismo nivel que la del drenador. Esta corriente es a menudo más alta que la corriente, que se puede alcanzar con el circuito de medición del medidor. 
 
-• Frequency
+• Frequency. 
