@@ -14,7 +14,7 @@ El aspecto de la caja sin la tapa en fase de diseño lo vemos en la imagen sigui
 
 Y el aspecto del modelo impreso en 3D en la imagen siguiente:
 
-![]()
+![](https://github.com/fgcoca/Medidor-componentes-GM328A/blob/master/3D/imagenes/cajon.png)
 
 A continuación tenemos una imagen de una captura del diseño de la tapa para la caja:
 
@@ -28,7 +28,7 @@ Para el montaje de la tapa sobre la caja tan solo necesitamos un trozo de filame
 
 El aspecto final del conjunto lo vemos en la imagen siguiente:
 
-![]()
+![](https://github.com/fgcoca/Medidor-componentes-GM328A/blob/master/3D/imagenes/final.png)
 
 
 
